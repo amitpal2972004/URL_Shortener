@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LinkSnap - URL Shortener</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+ <div class="particle" style="left: 10%; animation-delay: 0s;"></div>
+    <div class="particle" style="left: 20%; animation-delay: 2s;"></div>
+    <div class="particle" style="left: 30%; animation-delay: 4s;"></div>
+    <div class="particle" style="left: 40%; animation-delay: 1s;"></div>
+    <div class="particle" style="left: 50%; animation-delay: 3s;"></div>
+    <div class="particle" style="left: 60%; animation-delay: 5s;"></div>
+    <div class="particle" style="left: 70%; animation-delay: 2.5s;"></div>
+    <div class="particle" style="left: 80%; animation-delay: 4.5s;"></div>
+    <div class="particle" style="left: 90%; animation-delay: 1.5s;"></div>
+
+    <div class="container">
+        <div class="logo">
+            <h1> LinkSnap</h1>
+            <p>Shorten your links instantly</p>
+        </div>
+
+        <div class="input-group">
+            <input 
+                type="url" 
+                id="urlInput" 
+                placeholder="Enter your long URL here..."
+                required
+            >
+        </div>
+
+        <button class="btn-shorten" onclick="shortenURL()">
+            Shorten URL
+        </button>
+
+        <div class="result-container" id="resultContainer">
+            <h3> Your shortened URL:</h3>
+            <div class="result-box">
+                <a class="short-url" id="shortUrl" href="#" target="_blank"></a>
+                <button class="btn-copy" id="copyBtn" onclick="copyURL()">Copy</button>
+            </div>
+        </div>
+
+        <div class="stats">
+            <div class="stat-card">
+                <div class="stat-number" id="totalLinks">0</div>
+                <div class="stat-label">Links Created</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number" id="charsSaved">0</div>
+                <div class="stat-label">Chars Saved</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="notification" id="notification">
+         Copied to clipboard!
+    </div>
+</body>
+</html>
